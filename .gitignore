@@ -1,0 +1,27 @@
+# .NET 빌드 결과물
+bin/
+obj/
+*.user
+*.suo
+
+# 로컬 환경 설정 (DB 비번, API 키 등 — 절대 커밋 금지)
+appsettings.Development.json
+appsettings.Local.json
+*.local.json
+.env
+.env.*
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Flutter (나중에 추가될 프론트)
+frontend/.dart_tool/
+frontend/build/
+frontend/.flutter-plugins
+frontend/.flutter-plugins-dependencies
+frontend/pubspec.lock
